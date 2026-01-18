@@ -1,0 +1,30 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "Ferdi-plugins",
+  "description": "Ferdi's personal Claude Code plugins collection",
+  "owner": {
+    "name": "Daan Ferdinandusse"
+  },
+  "plugins": [
+    {
+      "name": "spec-driven-dev",
+      "description": "Create comprehensive spec documents through deep iterative interviews, then implement them phase-by-phase with verification and decision logging",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daan Ferdinandusse"
+      },
+      "source": "./plugins/spec-driven-dev",
+      "category": "development"
+    },
+    {
+      "name": "react-best-practices",
+      "description": "React and Next.js performance optimization guidelines from Vercel Engineering. Contains 40+ rules across 8 categories for writing, reviewing, and refactoring React/Next.js code.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Vercel"
+      },
+      "source": "./plugins/react-best-practices",
+      "category": "development"
+    }
+  ]
+}
